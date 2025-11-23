@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <!--head_common_layout 시작-->
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0">
+    <title> Chart Mockup </title>
+    <!--head_common_layout 끝-->
+    <link rel="stylesheet" href="https://www.onmydata.go.kr/resources/css/index.min.css">
+    <script src="https://www.onmydata.go.kr/resources/js/lib/jquery-3.7.1.js"></script>
+    <script src="https://www.onmydata.go.kr/resources/js/cmm/bootstrap.bundle.min.js"></script>
+    <script src="https://www.onmydata.go.kr/resources/js/cmm/ajax-ccmmon.js"></script>
+    <script src="https://www.onmydata.go.kr/resources/js/cmm/common.js"></script>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/d3-sankey@0.12.3/dist/d3-sankey.min.js"></script>
+
+    <script src="https://www.onmydata.go.kr/resources/js/cmm/pub.js"></script>
+</head>
+
+<body class="pub-html">
+<div class="visually-hidden-focusable overflow-hidden">
+    <a href="#container">본문 바로가기</a>
+    <a href="#header">메뉴 바로가기</a>
+</div>
+<div id="wrap">
+
+    <!-- container -->
+    <main id="container">
+        <!--contents_layout start-->
+        <div class="container container-main">
+            <!-- Bubble -->
+            <style>
+                @media (min-width:1328px) {
+                    #bubbleChart svg text {
+                        font-size:16px;
+                    }
+
+                    #bubbleChart svg circle {
+                        transition:.2s ease-in-out;
+                    }
+
+                    #bubbleChart svg circle:hover {
+                        scale:1.1;
+                    }
+
+                    #bubbleChart svg circle + text {
+                        transition:.2s ease-in-out;
+                    }
+
+                    #bubbleChart svg circle:hover + text {
+                        scale:1.3;
+                        transition:.2s ease-in-out;
+                    }
+                }
+
+                #bubbleChart svg circle {
+                    cursor:pointer;
+                }
+
+                #bubbleChart svg text {
+                    font-size:12px;
+                }
+            </style>
+            <div id="bubbleChart" class="bubbleChart" style="width:100%; height:30rem; margin:auto;"></div>
+            <script>
+                // TO DO ----------------
+                // 원 최소 사이즈
+                // 모바일 value 미노출
+
+                const raw = {
+                    children: [
+                        {name: 'Adventure', value: 150},
+                        {name: 'Brand', value: 42},
+                        {name: 'Home & Garden', value: 32},
+                        {name: 'Research', value: 26},
+                        {name: 'Technology', value: 21},
+                        {name: 'Digital', value: 15},
+                        {name: 'Social Media', value: 13},
+                        {name: 'Sports', value: 4},
+                        {name: 'Pets', value: 2},
+                        {name: 'Food', value: 1}
+                    ]
+                };
+
+                const container = document.getElementById('bubbleChart');
+                const size = Math.min(container.clientWidth, 300);
+                const width = size;
+                const height = size;
+                const margin = 2;
+
+                const format = d3.format(',d');
+                const color = d3.scaleOrdinal(d3.schemePastel1);
+
+                const pack = d3.pack()
+                    .size([width - margin * 2, height - margin * 2])
+                    .padding(20);
+
+                const bubbleRoot = pack(
+                    d3.hierarchy(raw)
+                        .sum(d => d.value)
+                );
+
+                const bubbleSvg = d3.create('svg')
+                    .attr('width', width)
+                    .attr('height', height)
+                    .attr('viewBox', [-margin, -margin, width, height])
+                    .attr('style', 'width:100%; height:100%;')
+                    .attr('text-anchor', 'middle');
+
+                const node = bubbleSvg.append('g')
+                    .selectAll('g')
+                    .data(bubbleRoot.leaves())
+                    .join('g')
+                    .attr('transform', d => `translate(${d.x},${d.y})`);
+
+                node.append('title')
+                    .text(d => `${d.data.name}\n${format(d.value)}`);
+
+                node.append('circle')
+                    .attr('r', d => {
+                        let r = d.r;
+
+                        if (window.innerWidth >= 601) {
+                        const minRadius = 15; // 원하는 최소 반지름(px)
+                        r = Math.max(r, minRadius);
+                        }
+
+                        return r;
+                    })
+                    .attr('fill', (d, i) => color(i % 10))
+                    .attr('fill-opacity', 0.8)
+                    .on('click', function(){
+                        alert(1111111);
+                    });
+
+                const label = node.append('text')
+                    .style('pointer-events', 'none')
+                    .style('fill', '#111');
+
+                label.each(function (d) {
+                    const group = d3.select(this);
+                    const name = d.data.name;
+                    const words = name.split(/\s+/g); // 공백 기준 분리
+                    const canShow = d.r > 10;         // 최소 반지름
+
+                    //if (!canShow) return; // 최소 반지름일때 text 미노출
+
+                    words.forEach((w, i, arr) => {
+                        const yPos = canShow ? 0.35 : 0.8
+                        group.append('tspan')
+                            .attr('x', 0)
+                            .attr('y', `${i - (arr.length / 2) + yPos}em`)
+                            .text(w);
+                    });
+
+                    // 값
+                    if (canShow) {
+                        group.append('tspan')
+                            .attr('x', 0)
+                            .attr('y', `${(words.length / 2) + 0.5}em`)
+                            .attr('fill-opacity', 0.8)
+                            .text(format(d.data.value));
+                    }
+                });
+
+                d3.select('#bubbleChart').append(() => bubbleSvg.node());
+            </script>
+            <!-- //Bubble -->
+
+
+            <!-- Sankey Diagram -->
+            <style>
+                :root {
+                    --node-width:16px;
+                    --node-padding:12px;
+                }
+
+                header {
+                    padding:12px 16px;
+                    border-bottom:1px solid #eee;
+                    font-weight:600;
+                }
+
+                .chart-wrap {
+                    position:relative;
+                }
+
+                svg {
+                    width:100%;
+                    height:100%;
+                    display:block;
+                    background:#fff;
+                }
+
+                .node rect {
+                    fill-opacity:.9;
+                    shape-rendering:crispEdges;
+                }
+
+                .node text {
+                    font-size:12px;
+                    fill:#111;
+                    dominant-baseline:middle;
+                    pointer-events:none;
+                }
+
+                .link {
+                    fill:none;
+                    stroke-opacity:.25;
+                }
+
+                .link:hover {
+                    stroke-width:5px;
+                    stroke-opacity:1;
+                }
+
+                .legend {
+                    position:absolute;
+                    left:0px;
+                    top:40px;
+                    background:#fff;
+                    border:1px solid #eee;
+                    padding:8px 10px;
+                    border-radius:8px;
+                    box-shadow:0 2px 8px rgba(0, 0, 0, .06);
+                    font-size:12px;
+                }
+
+                .tooltip {
+                    position:absolute;
+                    pointer-events:none;
+                    background:#111;
+                    color:#fff;
+                    font-size:12px;
+                    padding:6px 8px;
+                    border-radius:6px;
+                    opacity:0;
+                    transform:translate(-50%, -120%);
+                    white-space:nowrap;
+                }
+            </style>
+            <div class="chart-wrap" id="chart">
+                <div>
+                    <input type="radio" name="sort" id="sort1" checked>
+                    <label for="sort1">정보전송자</label>
+                    <input type="radio" name="sort" id="sort2">
+                    <label for="sort2">개인정보분류</label>
+                </div>
+                <div class="legend" id="legend"></div>
+                <div class="tooltip" id="tooltip"></div>
+                <svg id="sankeySvg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid meet">
+                    <defs id="defs"></defs>
+                    <g id="viewport"></g>
+                </svg>
+            </div>
+            <script>
+                (function () {
+                    var chartEl = document.getElementById('chart');
+                    var svgEl = document.getElementById('sankeySvg');
+                    var gEl = document.getElementById('viewport');
+                    var defsEl = document.getElementById('defs');
+                    var legendEl = document.getElementById('legend');
+                    var tooltipEl = document.getElementById('tooltip');
+
+                    var fmt = new Intl.NumberFormat();
+                    var color = d3.scaleOrdinal(d3.schemeTableau10);
+
+                    // ▼ 추가: 브레이크포인트 & 상태
+                    var BREAKPOINT = 601;
+                    var __destroyed = false;     // 현재 차트가 파괴(destroy) 상태인지
+                    var __rawCache = null;       // XHR로 로드한 원본 보관
+                    // window.__graphCache 는 기존처럼 render용 그래프 캐시
+
+                    function getSize() {
+                        var w = chartEl.clientWidth || 1200;
+                        var h = chartEl.clientHeight || 700;
+                        // 높이는 원하는 방식으로 계산하세요. 기존 로직 유지:
+                        return {width: Math.max(700, w), height: Math.max(700, w) * 2};
+                    }
+
+                    // ▼ 추가: 파괴 조건
+                    function isBreakpoint() {
+                        return (chartEl.clientWidth || 0) <= BREAKPOINT;
+                    }
+
+                    // ▼ 추가: 차트 파괴(destroy)
+                    function destroyChart() {
+                        // SVG 내용 비우고 숨김
+                        gEl.innerHTML = "";
+                        defsEl.innerHTML = "";
+                        svgEl.style.display = 'none';
+                        legendEl.style.display = 'none';
+                        tooltipEl.style.display = 'none';
+                        __destroyed = true;
+                    }
+
+                    // ▼ 추가: 차트 복원(보이게)
+                    function restoreChart() {
+                        svgEl.style.display = 'block';
+                        legendEl.style.display = 'block';
+                        __destroyed = false;
+                    }
+
+                    function wrapKorean(text, maxChars) {
+                        if (maxChars == null) maxChars = 12;
+                        if (!text) return [""];
+                        var lines = [];
+                        for (var i = 0; i < text.length; i += maxChars) lines.push(text.slice(i, i + maxChars));
+                        return lines;
+                    }
+
+                    function createSankey(width, height) {
+                        var nodeWidth = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--node-width')) || 16;
+                        var nodePadding = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--node-padding')) || 12;
+
+                        return d3.sankey()
+                            .nodeId(function (d) {
+                                return d.name;
+                            })
+                            .nodeWidth(nodeWidth)
+                            .nodePadding(nodePadding)
+                            .extent([[20, 20], [width - 20, height - 20]]);
+                    }
+
+                    function buildGraph(raw) {
+                        var sankeyData = (raw && raw.chartData && raw.chartData.sankeyData) ? raw.chartData.sankeyData : [];
+                        var nodeData = (raw && raw.chartData && raw.chartData.nodeData) ? raw.chartData.nodeData : [];
+
+                        var nameSet = {};
+                        for (var i = 0; i < nodeData.length; i++) {
+                            var nm = nodeData[i].name;
+                            if (nm) nameSet[nm] = true;
+                        }
+                        for (var j = 0; j < sankeyData.length; j++) {
+                            var s = sankeyData[j].srcMetaNm;
+                            var t = sankeyData[j].dstMetaNm;
+                            if (s) nameSet[s] = true;
+                            if (t) nameSet[t] = true;
+                        }
+
+                        var nodes = [];
+                        for (var key in nameSet) if (Object.prototype.hasOwnProperty.call(nameSet, key)) nodes.push({name: key});
+
+                        var agg = {};
+                        for (var k = 0; k < sankeyData.length; k++) {
+                            var src = sankeyData[k].srcMetaNm, dst = sankeyData[k].dstMetaNm;
+                            if (!src || !dst) continue;
+                            var mkey = src + "||" + dst;
+                            agg[mkey] = (agg[mkey] || 0) + 1;
+                        }
+
+                        var links = [];
+                        for (var mkey in agg) if (Object.prototype.hasOwnProperty.call(agg, mkey)) {
+                            var parts = mkey.split("||");
+                            links.push({source: parts[0], target: parts[1], value: agg[mkey]});
+                        }
+
+                        return {nodes: nodes, links: links};
+                    }
+
+                    function drawLegend(names) {
+                        var html = "";
+                        var limit = Math.min(names.length, 10);
+                        for (var i = 0; i < limit; i++) {
+                            var n = names[i];
+                            var c = color(n);
+                            html += '<div style="display:flex;align-items:center;gap:6px;margin:2px 0;">' +
+                                '<span style="display:inline-block;width:10px;height:10px;background:' + c + ';border:1px solid #aaa;border-radius:2px"></span>' +
+                                '<span>' + n + '</span>' +
+                                '</div>';
+                        }
+                        legendEl.innerHTML = html;
+                    }
+
+                    function clearSelection() {
+                        gEl.innerHTML = "";
+                        defsEl.innerHTML = "";
+                    }
+
+                    function render(graph) {
+                        if (isBreakpoint()) {
+                            if (!__destroyed) destroyChart();
+                            return;
+                        }
+                        // 복원 후 렌더링
+                        if (__destroyed) restoreChart();
+
+                        var size = getSize();
+                        var width = size.width, height = size.height;
+                        svgEl.setAttribute('viewBox', '0 0 ' + width + ' ' + height);
+
+                        var sankey = createSankey(width, height);
+                        var layout = sankey({
+                            nodes: graph.nodes.map(function (d) {
+                                return Object.assign({}, d);
+                            }),
+                            links: graph.links.map(function (d) {
+                                return Object.assign({}, d);
+                            })
+                        });
+
+                        clearSelection();
+
+                        // 선 그라디언트
+                        for (var i = 0; i < layout.links.length; i++) {
+                            var l = layout.links[i];
+                            var id = 'grad-' + i;
+                            var grad = d3.select(defsEl)
+                                .append('linearGradient')
+                                .attr('id', id)
+                                .attr('gradientUnits', 'userSpaceOnUse')
+                                .attr('x1', l.source.x1).attr('x2', l.target.x0)
+                                .attr('y1', (l.source.y0 + l.source.y1) / 2)
+                                .attr('y2', (l.target.y0 + l.target.y1) / 2);
+
+                            grad.append('stop').attr('offset', '0%').attr('stop-color', color(l.source.name));
+                            grad.append('stop').attr('offset', '100%').attr('stop-color', color(l.target.name));
+                            l._stroke = 'url(#' + id + ')';
+                        }
+
+                        d3.select(gEl)
+                            .append('g')
+                            .attr('fill', 'none')
+                            .selectAll('path')
+                            .data(layout.links, function (d) {
+                                return d.index;
+                            })
+                            .join('path')
+                            .attr('class', 'link')
+                            .attr('d', d3.sankeyLinkHorizontal())
+                            .attr('stroke', function (d) {
+                                return d._stroke;
+                            })
+                            .attr('stroke-width', function (d) {
+                                return Math.max(1, d.width);
+                            })
+                            .on('mousemove', function (e, d) {
+                                var rect = chartEl.getBoundingClientRect();
+                                var x = e.clientX - rect.left;
+                                var y = e.clientY - rect.top;
+
+                                tooltipEl.style.opacity = 1;
+                                tooltipEl.style.left = x + 15 + 'px';
+                                tooltipEl.style.top = y - 20 + 'px';
+                                tooltipEl.textContent = d.source.name + ' → ' + d.target.name + ' (' + fmt.format(d.value) + ')';
+                            })
+                            .on('mouseleave', function () {
+                                tooltipEl.style.opacity = 0;
+                            });
+
+                        var node = d3.select(gEl)
+                            .append('g')
+                            .selectAll('g')
+                            .data(layout.nodes, function (d) {
+                                return d.name;
+                            })
+                            .join('g')
+                            .attr('class', 'node');
+
+                        node.append('rect')
+                            .attr('x', function (d) {
+                                return d.x0;
+                            })
+                            .attr('y', function (d) {
+                                return d.y0;
+                            })
+                            .attr('width', function (d) {
+                                return d.x1 - d.x0;
+                            })
+                            .attr('height', function (d) {
+                                return Math.max(2, d.y1 - d.y0);
+                            })
+                            .attr('rx', 4).attr('ry', 4)
+                            .attr('fill', function (d) {
+                                return color(d.name);
+                            })
+                            .attr('stroke', '#999');
+
+                        // node.append('text')
+                        //     .attr('x', function (d) {
+                        //         return d.x0 < width / 2 ? d.x1 + 6 : d.x0 - 6;
+                        //     })
+                        //     .attr('y', function (d) {
+                        //         return (d.y0 + d.y1) / 2;
+                        //     })
+                        //     .attr('text-anchor', function (d) {
+                        //         return d.x0 < width / 2 ? 'start' : 'end';
+                        //     })
+                        //     .selectAll('tspan')
+                        //     .data(function (d) {
+                        //         return d.name;
+                        //     })
+                        //     .join('tspan')
+                        //     .attr('x', function (_, i) {
+                        //         var parent = d3.select(this.parentNode).datum();
+                        //         return parent.x0 < width / 2 ? parent.x1 + 6 : parent.x0 - 6;
+                        //     })
+                        //     .attr('dy', function (t, i) {
+                        //         return i === 0 ? '0' : '1.1em';
+                        //     })
+                        //     .text(function (t) {
+                        //         return t;
+                        //     });
+
+                        const labelName = "라벨:"; // 나중에 동적으로 바꿀 예정
+
+                        node.append('text')
+                            .attr('x', d => d.x0 < width / 2 ? d.x1 + 6 : d.x0 - 6)
+                            .attr('y', d => (d.y0 + d.y1) / 2)
+                            .attr('text-anchor', d => d.x0 < width / 2 ? 'start' : 'end')
+                            .each(function (d) {
+                                const text = d3.select(this);
+                                text.append('tspan')
+                                .text(labelName + ' ')
+                                .attr('font-weight', 'bold')
+                                .attr('fill', 'blue');
+                                text.append('tspan')
+                                .text(d.name)
+                                .attr('fill', '#111');
+                            });
+
+                        // 범례 top10
+                        var majorSourcesSet = {};
+                        for (var s = 0; s < graph.links.length; s++) majorSourcesSet[graph.links[s].source] = true;
+                        var majorSources = [];
+                        for (var ms in majorSourcesSet) if (Object.prototype.hasOwnProperty.call(majorSourcesSet, ms)) majorSources.push(ms);
+                        drawLegend(majorSources);
+                    }
+
+                    var resizeTimer = null;
+                    window.addEventListener('resize', function () {
+                        if (!__rawCache) return; // 데이터 없으면 아무것도 하지 않음
+                        if (resizeTimer) clearTimeout(resizeTimer);
+                        resizeTimer = setTimeout(function () {
+                            // 화면이 작아지면 destroy, 넓어지면 재렌더
+                            if (isBreakpoint()) {
+                                if (!__destroyed) destroyChart();
+                            } else {
+                                if (__destroyed) restoreChart();
+                                render(window.__graphCache);
+                            }
+                        }, 10);
+                    });
+
+                    function loadJSON(url, onSuccess, onError) {
+                        var xhr = new XMLHttpRequest();
+                        xhr.open('GET', url, true);
+                        xhr.overrideMimeType('application/json');
+                        xhr.onreadystatechange = function () {
+                            if (xhr.readyState === 4) {
+                                if (xhr.status >= 200 && xhr.status < 300) {
+                                    try {
+                                        var json = JSON.parse(xhr.responseText);
+                                        onSuccess && onSuccess(json);
+                                    } catch (e) {
+                                        onError && onError(e);
+                                    }
+                                } else {
+                                    onError && onError(new Error('HTTP ' + xhr.status));
+                                }
+                            }
+                        };
+                        xhr.send(null);
+                    }
+
+                    function init() {
+                        loadJSON('./data.json', function (raw) {
+                            __rawCache = raw;
+                            var graph = buildGraph(raw);
+                            window.__graphCache = graph;
+
+                            // ▼ 초기 진입에서도 너비 확인
+                            if (isBreakpoint()) {
+                                destroyChart(); // 작으면 숨기기
+                            } else {
+                                restoreChart(); // 보이게
+                                render(graph);  // 그리고
+                            }
+                        }, function (err) {
+                            console.error('data.json 로드 실패:', err);
+                        });
+                    }
+
+                    init();
+                })();
+            </script>
+            <!-- //Sankey Diagram -->
+
+
+            <!-- Tidy Tree -->
+            <style>
+                #treeWrap {
+                    --node-fill:#fff;
+                    --node-stroke:#4b5563;
+                    --link-stroke:#cbd5e1;
+                    --text-fill:#111827;
+                    --hover:#2563eb;
+                }
+
+                #tree {
+                    width:100%;
+                    height:auto;
+                    display:block;
+                    border:1px solid #ddd;
+                }
+
+                #treeWrap .link {
+                    fill:none;
+                    stroke:var(--link-stroke);
+                    stroke-width:1.5;
+                }
+
+                #treeWrap .node circle {
+                    fill:var(--node-fill);
+                    stroke:var(--node-stroke);
+                    stroke-width:1.5;
+                }
+
+                #treeWrap .node text {
+                    font-size:12px;
+                    fill:var(--text-fill);
+                    user-select:none;
+                }
+
+                #treeWrap .node:hover circle {
+                    stroke:var(--hover);
+                    stroke-width:2;
+                }
+
+                #treeWrap .clickable {
+                    cursor:default;
+                }
+            </style>
+            <div id="treeWrap">
+                <svg id="tree" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid meet"></svg>
+            </div>
+            <script>
+                const treeData = [
+                    {name: "루트 A", children: [{name: "A-1"}, {name: "A-2", children: [{name: "A-2-1"}]}]},
+                    {name: "루트 B", children: [{name: "B-1"}, {name: "B-2", children: [{name: "B-2-1"}]}]},
+                    {name: "루트 C", children: [{name: "C-1"}, {name: "C-2", children: [{name: "C-2-1"}]}]},
+                    {name: "루트 D", children: [{name: "D-1"}, {name: "D-2", children: [{name: "D-2-1"}]}]},
+                    {name: "루트 E", children: [{name: "E-1"}, {name: "E-2", children: [{name: "E-2-1"}]}]},
+                    {name: "루트 F", children: [{name: "F-1"}, {name: "F-2", children: [{name: "F-2-1"}]}]},
+                    {name: "루트 G", children: [{name: "G-1"}, {name: "G-2", children: [{name: "G-2-1"}]}]},
+                    {name: "루트 H", children: [{name: "H-1"}, {name: "H-2", children: [{name: "H-2-1"}]}]},
+                    {name: "루트 I", children: [{name: "I-1"}, {name: "I-2", children: [{name: "I-2-1"}]}]},
+                    {name: "루트 J", children: [{name: "J-1"}, {name: "J-2", children: [{name: "J-2-1"}]}]}
+                ];
+
+                const virtualRootData = {name: "__virtual__", children: treeData};
+                
+                const isMobile = window.innerWidth <= 1328;
+
+                const svg = d3.select("#tree");
+                const gLinks = svg.append("g").attr("fill", "none");
+                const gNodes = svg.append("g");const dx = isMobile ? 28 : 14;
+                const dy = isMobile ? 200 : 140;
+                const padding = isMobile ? 160 : 80;
+                const fontSize = isMobile ? 20 : 6;
+                const circleRadius = isMobile ? 5 : 2;
+                const tree = d3.tree().nodeSize([dx, dy]);
+
+                
+
+                const diagonal = d3.linkHorizontal().x(d => d.y).y(d => d.x);
+
+                const root = d3.hierarchy(virtualRootData);
+                root.x0 = 0;
+                root.y0 = 0;
+
+                // 토글
+                function toggle(d) {
+                    if (d.children) {
+                        d._children = d.children;
+                        d.children = null;
+                    } else {
+                        d.children = d._children;
+                        d._children = null;
+                    }
+                }
+
+                function update(source) {
+                    tree(root);
+
+                    const nodes = root.descendants().filter(d => d.depth > 0);
+                    const links = root.links().filter(l => l.source.depth > 0);
+
+                    const xExtent = d3.extent(nodes, d => d.x);
+                    const yExtent = d3.extent(nodes, d => d.y);
+                    
+
+                    
+
+                    // tree 레이아웃
+                    
+                    
+                    const vbW = (yExtent[1] - yExtent[0]) + padding * 2;
+                    const vbH = (xExtent[1] - xExtent[0]) + padding / 2;
+                    const cx = (yExtent[0] + yExtent[1]) / 2;
+                    const cy = (xExtent[0] + xExtent[1]) / 2;
+                    svg
+                        .attr("width", vbW)
+                        .attr("height", vbH)
+                        .attr("viewBox", [cx - vbW / 2, cy - vbH / 2, vbW, vbH].join(" "));
+
+                    const linkSel = gLinks.selectAll("path.link").data(links, d => d.target.data.name);
+                    linkSel.exit().remove();
+                    linkSel.enter()
+                        .append("path")
+                        .attr("class", "link")
+                        .attr("stroke", "#cbd5e1")
+                        .attr("stroke-width", 1.5)
+                        .merge(linkSel)
+                        .attr("d", d => diagonal({source: d.source, target: d.target}));
+
+                    const nodeSel = gNodes.selectAll("g.node").data(nodes, d => d.data.name);
+                    const nodeEnter = nodeSel.enter().append("g")
+                        .attr("class", "node")
+                        .attr("cursor", "pointer")
+                        .attr("transform", d => `translate(${source.y0 ?? d.y},${source.x0 ?? d.x})`)
+                    //.on("click", (e, d) => { toggle(d); update(d); });
+
+                    nodeEnter.append("circle")
+                        .attr("r", circleRadius)
+                        .attr("fill", d => d._children ? "#e0edff" : "#fff")
+                        .attr("stroke", "#4b5563")
+                        .attr("stroke-width", 1.5);
+
+                    nodeEnter.append("text")
+                        .attr("dy", "0.1em")
+                        .attr("x", d => d.children || d._children ? -10 : 10)
+                        .attr("text-anchor", d => d.children || d._children ? "end" : "start")
+                        .style("font-size", fontSize + "px")
+                        .text(d => d.data.name);
+
+                    // 애니메이션
+                    nodeSel.merge(nodeEnter)
+                        .transition().duration(300)
+                        .attr("transform", d => `translate(${d.y},${d.x})`);
+
+                    nodeSel.exit().remove();
+
+                    root.eachBefore(d => {
+                        d.x0 = d.x;
+                        d.y0 = d.y;
+                    });
+                }
+
+                window.addEventListener('resize', function () {
+                    const newIsMobile = window.innerWidth <= 1328;
+                    if (newIsMobile !== isMobile) {
+                        // 모바일 여부가 달라졌으면 새로고침 또는 재렌더
+                        //location.reload(); // 가장 간단한 방법
+                        update(root);
+                        // 또는 트리 상태 보존하면서 재렌더링 update(root) 호출 가능
+                    }
+                });
+
+                update(root);
+
+                
+            </script>
+            <!-- //Tidy Tree -->
+        </div>
+    </main>
+</div>
+</body>
+</html>

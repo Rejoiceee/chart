@@ -1,0 +1,1573 @@
+{
+  "chartData": {
+    "sankeyData": [
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "영상검사",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "수술내역",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "진료내용정보",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "알레르기 및 불내성",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "약물처방내역",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "예방접종정보",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "이용정보",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "건강검진정보",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "진단내역",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "진료기록",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "진단검사",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "투약이력정보",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "환자정보",
+        "dstMetaSeCd": "04",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "요양병원",
+        "srcMetaSeCd": "01",
+        "dstMetaNm": "X",
+        "dstMetaSeCd": "05",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "병의원 소재지",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "함량",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "병의원/약국 명칭",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "건강검진정보",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "알레르기 및 불내성 반응",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "진단검사 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "진료형태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "생년월일",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "알레르기 및 불내성 원인 물질",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "약물 처방 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "수술 및 처치명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "알레르기 및 불내성 원인 구분",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "조제일자",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "투약량",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "약물 처방 의도",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "서비스음성이용량",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "서비스이용연월",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "참고구간",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "수술 및 처치 일자",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "검사 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "총투약일수",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "영유아건강검진정보",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "검사 항목명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "내원 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "약물 처방 일시",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "조회일시",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "검사 일시",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "검사 의뢰일",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "검사구분(영상)",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "서비스데이터이용량",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "성분코드",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "암건강검진정보",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "성명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "성별",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "추가정보",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "접종자 현황(성명, 성별, 생년월일)",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "검사구분(진단)",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "약물 투여 방법",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "접종차수",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "진단 및 주호소 정보",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "수술 및 처치 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "지참약 여부",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "예방접종명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "접종일자",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "서비스문자이용량",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "약품명(제품명)",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "약품코드",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "약품 제품명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "내원 기간",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "진단명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "대상자 현황",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "진료개시일",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "진료 구분",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "알레르기 및 불내성 기록 일시",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "접종기관명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "처방횟수",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "투여횟수",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "진단 임상적 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "방문입원일수",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "진단 일자",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "검사 결과",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "검사명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "서비스이용내역목록",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "서비스이용목록개수",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "X",
+        "srcMetaSeCd": "04",
+        "dstMetaNm": "본인부담금",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "영상검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "검사명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "투약이력정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "약품코드",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "환자정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "성명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료내용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "본인부담금",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "투약이력정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "성분코드",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "예방접종정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "접종일자",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "이용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "서비스문자이용량",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "이용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "서비스이용내역목록",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "이용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "조회일시",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료기록",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진료 구분",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "영상검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료기록",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진단 일자",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "수술내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "수술 및 처치 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "투약이력정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "총투약일수",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "투약이력정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "투여횟수",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "수술내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "수술 및 처치명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "약물처방내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "건강검진정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "영유아건강검진정보",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "영상검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "검사 의뢰일",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "투약이력정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "조제일자",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "환자정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "건강검진정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "암건강검진정보",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진단검사 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진료 구분",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료기록",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진단 임상적 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "약물처방내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "약물 투여 방법",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "약물처방내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 기간",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "약물처방내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "약물 처방 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "예방접종정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "접종차수",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료내용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진료형태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "영상검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "검사 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "영상검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 기간",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "알레르기 및 불내성",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "알레르기 및 불내성 원인 구분",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "영상검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진료 구분",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료기록",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "알레르기 및 불내성",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "알레르기 및 불내성 기록 일시",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "이용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "서비스이용연월",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "검사 항목명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "약물처방내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "약품 제품명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "투약이력정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "약품명(제품명)",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "환자정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 기간",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "환자정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "생년월일",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "예방접종정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "접종자 현황(성명, 성별, 생년월일)",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 기간",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료내용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "병의원/약국 명칭",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료내용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "처방횟수",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "알레르기 및 불내성",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "추가정보",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진단 및 주호소 정보",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진단명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "투약이력정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "함량",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료기록",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 기간",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "영상검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "검사구분(영상)",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "예방접종정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "예방접종명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "알레르기 및 불내성",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "알레르기 및 불내성 반응",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "예방접종정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "접종기관명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "알레르기 및 불내성",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "알레르기 및 불내성 원인 물질",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진단 임상적 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료기록",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진단 및 주호소 정보",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "환자정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진료 구분",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "수술내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "수술 및 처치 일자",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "약물처방내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진료 구분",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "이용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "서비스데이터이용량",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료내용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "방문입원일수",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "투약이력정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "투약량",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "약물처방내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "지참약 여부",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "이용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "서비스이용목록개수",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "검사 일시",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 기간",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "약물처방내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "약물 처방 의도",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "약물처방내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "약물 처방 일시",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진료 구분",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "참고구간",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료내용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "대상자 현황",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "수술내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진료 구분",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "검사 결과",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료내용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "병의원 소재지",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료내용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진료개시일",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "수술내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 기간",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "수술내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "내원 상태",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "영상검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "검사 결과",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "이용정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "서비스음성이용량",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진료기록",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진단명",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "환자정보",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "성별",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단검사",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "검사구분(진단)",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      },
+      {
+        "srcMetaNm": "진단내역",
+        "srcMetaSeCd": "05",
+        "dstMetaNm": "진단 일자",
+        "dstMetaSeCd": "06",
+        "dstMetaVal": null,
+        "fldCd": null
+      }
+    ],
+    "nodeData": [
+      {
+        "name": "수술 및 처치 일자"
+      },
+      {
+        "name": "알레르기 및 불내성 기록 일시"
+      },
+      {
+        "name": "건강검진정보"
+      },
+      {
+        "name": "예방접종정보"
+      },
+      {
+        "name": "알레르기 및 불내성"
+      },
+      {
+        "name": "알레르기 및 불내성 원인 구분"
+      },
+      {
+        "name": "성분코드"
+      },
+      {
+        "name": "알레르기 및 불내성 원인 물질"
+      },
+      {
+        "name": "서비스데이터이용량"
+      },
+      {
+        "name": "진단 임상적 상태"
+      },
+      {
+        "name": "약품코드"
+      },
+      {
+        "name": "검사 의뢰일"
+      },
+      {
+        "name": "투여횟수"
+      },
+      {
+        "name": "요양병원"
+      },
+      {
+        "name": "예방접종명"
+      },
+      {
+        "name": "서비스이용목록개수"
+      },
+      {
+        "name": "약물 처방 상태"
+      },
+      {
+        "name": "조회일시"
+      },
+      {
+        "name": "검사 상태"
+      },
+      {
+        "name": "성별"
+      },
+      {
+        "name": "병의원 소재지"
+      },
+      {
+        "name": "약품 제품명"
+      },
+      {
+        "name": "서비스이용내역목록"
+      },
+      {
+        "name": "진단내역"
+      },
+      {
+        "name": "알레르기 및 불내성 반응"
+      },
+      {
+        "name": "생년월일"
+      },
+      {
+        "name": "참고구간"
+      },
+      {
+        "name": "암건강검진정보"
+      },
+      {
+        "name": "투약량"
+      },
+      {
+        "name": "진료기록"
+      },
+      {
+        "name": "내원 상태"
+      },
+      {
+        "name": "접종기관명"
+      },
+      {
+        "name": "수술 및 처치명"
+      },
+      {
+        "name": "총투약일수"
+      },
+      {
+        "name": "수술 및 처치 상태"
+      },
+      {
+        "name": "약물처방내역"
+      },
+      {
+        "name": "병의원/약국 명칭"
+      },
+      {
+        "name": "진단 일자"
+      },
+      {
+        "name": "진단검사"
+      },
+      {
+        "name": "대상자 현황"
+      },
+      {
+        "name": "약물 처방 일시"
+      },
+      {
+        "name": "검사 결과"
+      },
+      {
+        "name": "환자정보"
+      },
+      {
+        "name": "진료내용정보"
+      },
+      {
+        "name": "검사명"
+      },
+      {
+        "name": "영유아건강검진정보"
+      },
+      {
+        "name": "진단 및 주호소 정보"
+      },
+      {
+        "name": "약품명(제품명)"
+      },
+      {
+        "name": "접종자 현황(성명, 성별, 생년월일)"
+      },
+      {
+        "name": "검사 일시"
+      },
+      {
+        "name": "접종일자"
+      },
+      {
+        "name": "약물 처방 의도"
+      },
+      {
+        "name": "서비스음성이용량"
+      },
+      {
+        "name": "X"
+      },
+      {
+        "name": "이용정보"
+      },
+      {
+        "name": "진단검사 상태"
+      },
+      {
+        "name": "검사구분(영상)"
+      },
+      {
+        "name": "내원 기간"
+      },
+      {
+        "name": "검사 항목명"
+      },
+      {
+        "name": "조제일자"
+      },
+      {
+        "name": "진료 구분"
+      },
+      {
+        "name": "검사구분(진단)"
+      },
+      {
+        "name": "영상검사"
+      },
+      {
+        "name": "진료형태"
+      },
+      {
+        "name": "본인부담금"
+      },
+      {
+        "name": "수술내역"
+      },
+      {
+        "name": "지참약 여부"
+      },
+      {
+        "name": "진료개시일"
+      },
+      {
+        "name": "진단명"
+      },
+      {
+        "name": "성명"
+      },
+      {
+        "name": "약물 투여 방법"
+      },
+      {
+        "name": "투약이력정보"
+      },
+      {
+        "name": "서비스문자이용량"
+      },
+      {
+        "name": "처방횟수"
+      },
+      {
+        "name": "방문입원일수"
+      },
+      {
+        "name": "서비스이용연월"
+      },
+      {
+        "name": "접종차수"
+      },
+      {
+        "name": "추가정보"
+      },
+      {
+        "name": "함량"
+      }
+    ]
+  }
+}
